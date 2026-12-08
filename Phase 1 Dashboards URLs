@@ -1,0 +1,5 @@
+http://localhost:3000/d/de1-batch/de-1-7c-batch-ingestion?orgId=1&refresh=10s&from=1796138433261&to=1796743233261
+http://localhost:3000/d/de2-stream/de-2-7c-streaming-ingestion?orgId=1&refresh=10s&from=1796138460307&to=1796743260308
+http://localhost:3000/d/de3-storage/de-3-7c-storage-and-staging?orgId=1&refresh=10s&from=1796138475354&to=1796743275354
+http://localhost:3000/d/de4-query/de-4-7c-query-layer?orgId=1&refresh=10s&from=1796138495622&to=1796743295622
+http://localhost:3000/d/de5-pipeline/de-5-7c-pipeline-and-data-quality?orgId=1&refresh=10s&from=1796138510694&to=1796743310694
